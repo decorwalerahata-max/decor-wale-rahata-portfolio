@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decorwale Rahata - Event Decoration Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fafafa;
+            color: #333;
+        }
+        
+        .cover {
+            height: 100vh;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8d5c4 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .cover h1 {
+            font-size: 4rem;
+            color: #8b6f47;
+            margin-bottom: 1rem;
+        }
+        
+        .cover .subtitle {
+            font-size: 1.8rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 20px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+        
+        .section-header {
+            background: #8b6f47;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 2.5rem;
+            margin-top: 20px;
+        }
+        
+        .entry-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            background: white;
+            margin-bottom: 20px;
+        }
+        
+        .entry-title {
+            font-size: 2.5rem;
+            color: #8b6f47;
+            margin-bottom: 10px;
+        }
+        
+        .entry-subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        
+        .image-grid img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .image-grid img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+        
+        /* Mobile optimization */
+        @media (max-width: 768px) {
+            .image-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .image-grid img {
+                height: 300px;
+            }
+            
+            .cover h1 {
+                font-size: 2.5rem;
+            }
+            
+            .cover .subtitle {
+                font-size: 1.3rem;
+            }
+            
+            .entry-title {
+                font-size: 2rem;
+            }
+            
+            .section-header {
+                font-size: 1.8rem;
+            }
+            
+            .whatsapp-btn {
+                font-size: 1.2rem;
+                padding: 15px 30px;
+            }
+            
+            .book-btn {
+                font-size: 1.1rem;
+                padding: 15px 35px;
+                margin: 10px 5px;
+            }
+        }
+        
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .tags {
+            color: #8b6f47;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        
+        .book-btn-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .book-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 18px 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .book-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+        
+        .contact-section {
+            background: #8b6f47;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .contact-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+        
+        .contact-info {
+            font-size: 1.2rem;
+            line-height: 2;
+        }
+        
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        @media print {
+            .whatsapp-btn, .book-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cover Page -->
+    <div class="cover">
+        <div>
+            <h1>Decorwale Rahata</h1>
+            <p class="subtitle">Event Decoration & Management</p>
+            <p style="font-size: 1.2rem; color: #8b6f47; margin-bottom: 2rem;">Professional Bridal & Event Decoration Portfolio</p>
+            <a href="https://wa.me/919834771209?text=Hi%20Decorwale%20Rahata,%20I%20want%20to%20book%20event%20decoration" class="whatsapp-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <br><br>
+            <a href="https://wa.me/919067177175?text=Hi%20Decorwale%20Rahata,%20I%20want%20to%20book%20event%20decoration" class="whatsapp-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- BRIDAL ENTRIES SECTION -->
+    <div class="section-header">
+        ✨ BRIDAL ENTRIES ✨
+    </div>
+
+    <!-- Entry 1: Fog & Pyro Entry -->
+    <div class="entry-section">
+        <h2 class="entry-title">Fog & Pyro Entry</h2>
+        <p class="entry-subtitle">Magical Bridal Entrance</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-11 at 22.52.55.jpeg" alt="Fog Entry 1">
+            <img src="WhatsApp Image 2026-02-11 at 22.52.56.jpeg" alt="Fog Entry 2">
+            <img src="WhatsApp Image 2026-02-11 at 22.52.56 (1).jpeg" alt="Fog Entry 3">
+            <img src="WhatsApp Image 2026-02-11 at 22.52.57.jpeg" alt="Fog Entry 4">
+            <img src="WhatsApp Image 2026-02-11 at 22.54.44.jpeg" alt="Fog Entry 5">
+        </div>
+        
+        <p class="description">Enchanting fog effect combined with spectacular pyro display creates an unforgettable magical entrance. Features professional lighting, safe pyrotechnics, and dramatic atmosphere for the perfect bridal moment.</p>
+        
+        <p class="tags">#FogEntry #PyroEntry #BridalEntry #MagicalEntrance</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Fog%20%26%20Pyro%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Fog%20%26%20Pyro%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Entry 2: Mirror Entry -->
+    <div class="entry-section">
+        <h2 class="entry-title">Mirror Entry</h2>
+        <p class="entry-subtitle">Royal Elegance</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-11 at 22.55.39.jpeg" alt="Mirror Entry 1">
+            <img src="WhatsApp Image 2026-02-11 at 22.55.40.jpeg" alt="Mirror Entry 2">
+            <img src="WhatsApp Image 2026-02-11 at 22.56.51.jpeg" alt="Mirror Entry 3">
+            <img src="WhatsApp Image 2026-02-11 at 22.56.51 (1).jpeg" alt="Mirror Entry 4">
+            <img src="WhatsApp Image 2026-02-11 at 22.56.51 (2).jpeg" alt="Mirror Entry 5">
+        </div>
+        
+        <p class="description">Stunning mirror walkway with golden accents and ambient lighting. Reflective surfaces amplify the grandeur creating a royal atmosphere. Perfect for grand bridal entrances with sophisticated elegance.</p>
+        
+        <p class="tags">#MirrorEntry #RoyalEntry #ElegantDecor #BridalWalkway</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Mirror%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Mirror%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Entry 3: Pyro Entry -->
+    <div class="entry-section">
+        <h2 class="entry-title">Pyro Entry</h2>
+        <p class="entry-subtitle">Spectacular Celebration</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-11 at 22.58.10.jpeg" alt="Pyro Entry 1">
+            <img src="WhatsApp Image 2026-02-11 at 22.58.10 (1).jpeg" alt="Pyro Entry 2">
+            <img src="WhatsApp Image 2026-02-11 at 22.58.12.jpeg" alt="Pyro Entry 3">
+            <img src="WhatsApp Image 2026-02-11 at 22.58.13.jpeg" alt="Pyro Entry 4">
+            <img src="WhatsApp Image 2026-02-11 at 22.58.13 (1).jpeg" alt="Pyro Entry 5">
+        </div>
+        
+        <p class="description">Dramatic pyrotechnic display with controlled flame effects and synchronized lighting. Creates high-energy, unforgettable entrance moments with safe and professional pyro equipment for grand celebrations.</p>
+        
+        <p class="tags">#PyroEntry #FireworksEntry #SpectacularEntry #GrandEntrance</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Pyro%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Pyro%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Entry 4: Stufen Glass Entry -->
+    <div class="entry-section">
+        <h2 class="entry-title">Stufen Glass Entry</h2>
+        <p class="entry-subtitle">Modern Elegance</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-12 at 19.51.49.jpeg" alt="Stufen Glass 1">
+            <img src="WhatsApp Image 2026-02-12 at 19.51.49 (1).jpeg" alt="Stufen Glass 2">
+            <img src="WhatsApp Image 2026-02-12 at 19.51.50.jpeg" alt="Stufen Glass 3">
+            <img src="WhatsApp Image 2026-02-12 at 19.51.50 (1).jpeg" alt="Stufen Glass 4">
+            <img src="WhatsApp Image 2026-02-12 at 19.51.50 (2).jpeg" alt="Stufen Glass 5">
+        </div>
+        
+        <p class="description">Sophisticated stufen glass entry with modern design and elegant lighting. Features premium glass panels and contemporary styling for a luxurious bridal entrance with stunning visual appeal.</p>
+        
+        <p class="tags">#StufenGlass #ModernEntry #GlassDecor #LuxuryEntry</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Stufen%20Glass%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Stufen%20Glass%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Entry 5: Balloon Fly Entry -->
+    <div class="entry-section">
+        <h2 class="entry-title">Balloon Fly Entry</h2>
+        <p class="entry-subtitle">Floating Dreams</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-12 at 20.02.13.jpeg" alt="Balloon Fly 1">
+            <img src="WhatsApp Image 2026-02-12 at 20.02.14.jpeg" alt="Balloon Fly 2">
+            <img src="WhatsApp Image 2026-02-12 at 20.02.14 (1).jpeg" alt="Balloon Fly 3">
+            <img src="WhatsApp Image 2026-02-12 at 20.02.15.jpeg" alt="Balloon Fly 4">
+            <img src="WhatsApp Image 2026-02-12 at 20.02.15 (1).jpeg" alt="Balloon Fly 5">
+        </div>
+        
+        <p class="description">Magical balloon fly entry with helium balloons floating gracefully. Creates a dreamy atmosphere with balloons ascending into the air, perfect for romantic celebrations and memorable bridal moments.</p>
+        
+        <p class="tags">#BalloonFly #FloatingBalloons #DreamyEntry #HeliumBalloons</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Balloon%20Fly%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Balloon%20Fly%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Entry 6: Balloon Drop Entry -->
+    <div class="entry-section">
+        <h2 class="entry-title">Balloon Drop Entry</h2>
+        <p class="entry-subtitle">Surprise Celebration</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-12 at 19.59.58.jpeg" alt="Balloon Drop 1">
+            <img src="WhatsApp Image 2026-02-12 at 19.59.59.jpeg" alt="Balloon Drop 2">
+            <img src="WhatsApp Image 2026-02-12 at 19.59.59 (1).jpeg" alt="Balloon Drop 3">
+            <img src="WhatsApp Image 2026-02-12 at 20.00.36.jpeg" alt="Balloon Drop 4">
+            <img src="WhatsApp Image 2026-02-12 at 20.01.53.jpeg" alt="Balloon Drop 5">
+        </div>
+        
+        <p class="description">Exciting balloon drop entrance with colorful balloons cascading from above. Creates a spectacular surprise moment perfect for celebrations, parties, and special bridal events with vibrant energy.</p>
+        
+        <p class="tags">#BalloonDrop #SurpriseEntry #PartyDecor #BalloonCelebration</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Balloon%20Drop%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Balloon%20Drop%20Entry%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- BIRTHDAY & EVENT DECORATIONS SECTION -->
+    <div class="section-header">
+        🎉 BIRTHDAY & EVENT DECORATIONS 🎉
+    </div>
+
+    <!-- Entry 7: Ring Decoration -->
+    <div class="entry-section">
+        <h2 class="entry-title">Ring Decoration</h2>
+        <p class="entry-subtitle">Birthday Special</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-11 at 23.00.13.jpeg" alt="Ring 1">
+            <img src="WhatsApp Image 2026-02-11 at 23.00.14.jpeg" alt="Ring 2">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.21.jpeg" alt="Ring 3">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.21 (1).jpeg" alt="Ring 4">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.22.jpeg" alt="Ring 5">
+        </div>
+        
+        <p class="description">Beautiful ring-shaped decorations perfect for birthday celebrations. Creative circular designs with balloons, flowers, and lights creating stunning focal points for memorable birthday parties.</p>
+        
+        <p class="tags">#RingDecoration #BirthdayRing #CircularDecor #BirthdaySpecial</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Ring%20Decoration%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Ring%20Decoration%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Entry 8: Floral Wall Decoration -->
+    <div class="entry-section">
+        <h2 class="entry-title">Floral Wall Decoration</h2>
+        <p class="entry-subtitle">Event Elegance</p>
+        
+        <div class="image-grid">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.38.jpeg" alt="Floral 1">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.39.jpeg" alt="Floral 2">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.39 (1).jpeg" alt="Floral 3">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.39 (2).jpeg" alt="Floral 4">
+            <img src="WhatsApp Image 2026-02-11 at 23.02.39 (3).jpeg" alt="Floral 5">
+        </div>
+        
+        <p class="description">Luxurious floral wall installations with fresh flowers and elegant arrangements. Perfect backdrop for events, weddings, and photo sessions. Creates stunning visual impact with natural beauty.</p>
+        
+        <p class="tags">#FloralWall #FlowerDecoration #EventBackdrop #FloralArt</p>
+        
+        <div class="book-btn-container">
+            <a href="https://wa.me/919834771209?text=Hi,%20I%20want%20to%20book%20Floral%20Wall%20Decoration%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 10px; color: #8b6f47; font-weight: bold;">OR</span>
+            <a href="https://wa.me/919067177175?text=Hi,%20I%20want%20to%20book%20Floral%20Wall%20Decoration%20for%20my%20event" class="book-btn" target="_blank">
+                📱 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="contact-section">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p><strong>Decorwale Rahata</strong></p>
+            <p>Event Decoration & Management Specialist</p>
+            <br>
+            <p>📍 Location: Rahata, Maharashtra</p>
+            <p>📱 WhatsApp: +91 9834771209 | +91 9067177175</p>
+            <p>📧 Email: decorwalerahata@gmail.com</p>
+            <p>📷 Instagram: @decor_wale_rahata</p>
+            <br>
+            <a href="https://wa.me/919834771209?text=Hi%20Decorwale%20Rahata,%20I%20want%20to%20book%20event%20decoration" class="whatsapp-btn" target="_blank">
+                💬 WhatsApp: +91 9834771209
+            </a>
+            <span style="margin: 0 15px;"></span>
+            <a href="https://wa.me/919067177175?text=Hi%20Decorwale%20Rahata,%20I%20want%20to%20book%20event%20decoration" class="whatsapp-btn" target="_blank">
+                💬 WhatsApp: +91 9067177175
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2026 Decorwale Rahata - Event Decoration & Management. All rights reserved.</p>
+    </div>
+</body>
+</html>
